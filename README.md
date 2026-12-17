@@ -9,7 +9,7 @@ Most of what's here started as a problem I hit in my own work.
 
 **What I'm working on**
 
-- **memex** — a local knowledge system over my own Google Workspace. It syncs
+- **[memex](https://github.com/tedwas/memex)** — a local knowledge system over my own Google Workspace. It syncs
   Drive, Gmail, Chat and Calendar into SQLite, exports them as markdown, and
   searches that on-device with BM25 plus local embeddings. The corpus never
   leaves the laptop. "Who emailed me on Monday?" and "has anyone mentioned this
