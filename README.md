@@ -1,7 +1,7 @@
 ## Hi, I'm Ted
 
 I'm a product manager who builds the things I'd otherwise be writing specs for.
-Right now I'm at Rokt working on mParticle — customer data infrastructure, AI
+Right now I'm at Rokt working on mParticle; customer data infrastructure, AI
 agents, and the unglamorous plumbing between systems that were never designed to
 talk to each other. Before that, Salesforce, Tableau and IBM.
 
